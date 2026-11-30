@@ -177,9 +177,16 @@ Comprehensive object-oriented implementations of core computer science data stru
 
 - 💬 **NLP Sentiment Classification Pipeline:** End-to-end text preprocessing (tokenization, stop-word removal, lemmatization), **TF-IDF** vectorization, and **Naive Bayes** classification (`Python`, `scikit-learn`, `NLTK`).
 - 🛍️ **E-Commerce Revenue & Anomaly Analytics:** Investigated Pareto revenue concentration, payment channel distribution, and isolated a category-specific order cancellation anomaly (`PostgreSQL`, `Python`, `Matplotlib`, `Seaborn`).
-- 🌐 **Personal Developer Portfolio Website:** Responsive modern web portfolio showcasing projects and technical articles (`React`, `Vite`, `Tailwind CSS`).
+- 🌐 **Personal Developer Portfolio Website (Makhmoor Analytics):** Responsive web portfolio showcasing data analytics projects, technical research, and Medium articles — [**Live Website →**](https://shehbaz-makhmoor-ali.vercel.app/) · [**Repository →**](https://github.com/Shehbaz-Makhmoor-Ali/personal-portfolio)
 
 </details>
+
+<br/>
+
+## ✍️ Featured Technical Writing on Medium
+
+- 🤖 **[Agentic AI: The Future Is Not Just About Asking AI Questions-It’s About Giving AI the Ability to Act](https://medium.com/@shehbazmakhmoorali/agentic-ai-the-future-is-not-just-about-asking-ai-questions-its-about-giving-ai-the-ability-to-b2d601258281)** — *From chatbots that generate answers to intelligent agents that plan, make decisions, use tools, and execute tasks (`Nov 30, 2026` · `6 min read`).*
+- 🌱 **[Somewhere Between Who I Am and Who I Want to Become](https://medium.com/@shehbazmakhmoorali/somewhere-between-who-i-am-and-who-i-want-to-become-15e2fdd8562a)** — *An ongoing journey of ambition, uncertainty, curiosity, and becoming (`Nov 10, 2026` · `3 min read`).*
 
 <br/>
 
